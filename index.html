@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>petzzia</title>
+    <link rel="stylesheet" href="css/style.css" />
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome (Free) -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <div class="app">
+      <aside class="sidebar">
+        <button class="nav-btn active" title="Menu">
+          <i class="fa-solid fa-book-open"></i>
+        </button>
+        <button class="nav-btn" title="Home">
+          <i class="fa-solid fa-house"></i>
+        </button>
+        <button class="nav-btn" title="Messages">
+          <i class="fa-regular fa-message"></i>
+        </button>
+        <button class="nav-btn" title="Settings">
+          <i class="fa-solid fa-gear"></i>
+        </button>
+        <button class="nav-btn" title="Help">
+          <i class="fa-regular fa-circle-question"></i>
+        </button>
+      </aside>
+
+      <div class="content">
+        <section class="main">
+          <header class="topbar">
+            <div class="hello">
+              <div class="hi">Hello John</div>
+              <div class="title">Welcome Back</div>
+            </div>
+            <div class="top-actions">
+              <div class="search">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" placeholder="Search" />
+              </div>
+              <button class="icon-btn" title="Notifications">
+                <i class="fa-regular fa-bell"></i>
+              </button>
+              <div class="avatar">
+                <img
+                  src="images/fdb7ff7baf4338489fb8d6179850d7279522793c.jpg"
+                  alt="avatar"
+                />
+                <span>John Smith</span>
+              </div>
+            </div>
+          </header>
+
+          <div class="banner">
+            <div class="text">
+              <h2>Make Your First Order and Get <span>50% Off</span></h2>
+              <p>
+                In publishing and graphic design, Lorem ipsum is a placeholder
+                text commonly used to demonstrate the visual form.
+              </p>
+              <button class="btn">Order Now</button>
+            </div>
+            <img
+              class="pizza-img"
+              src="images/8135bee9009473d88cd7bc0f306d327540a54932.png"
+              alt="pizza"
+            />
+          </div>
+
+          <div class="menu-head">
+            <h3>Our Menu</h3>
+            <a class="see-all" href="#"
+              >See All <i class="fa-solid fa-angle-right"></i
+            ></a>
+          </div>
+          <div class="chips">
+            <span class="chip"
+              ><i class="fa-solid fa-pizza-slice"></i> Pizza</span
+            >
+            <span class="chip"><i class="fa-solid fa-burger"></i> Burger</span>
+            <span class="chip"><i class="fa-solid fa-utensils"></i> Fries</span>
+            <span class="chip"><i class="fa-solid fa-box"></i> Pack</span>
+          </div>
+
+          <div class="products">
+            <article class="card">
+              <div class="photo">
+                <img
+                  src="images/f0d0b09f92238aca7a81306ecf1176a683952430.png"
+                  alt="pepperoni"
+                />
+              </div>
+              <div class="body">
+                <h4>Pizza with Peperoni</h4>
+                <div class="meta">
+                  <i class="fa-regular fa-clock"></i> 14–20 minutes
+                </div>
+                <div class="price">$12</div>
+              </div>
+              <!-- absolute add button -->
+              <button class="add" title="Add">
+                <i class="fa-solid fa-plus"></i>
+              </button>
+            </article>
+
+            <article class="card">
+              <div class="photo">
+                <img
+                  src="images/f0d0b09f92238aca7a81306ecf1176a683952430.png"
+                  alt="cheese pizza"
+                />
+              </div>
+              <div class="body">
+                <h4>Pizza with Cheese</h4>
+                <div class="meta">
+                  <i class="fa-regular fa-clock"></i> 16–25 minutes
+                </div>
+                <div class="price">$14</div>
+              </div>
+              <!-- absolute add button -->
+              <button class="add" title="Add">
+                <i class="fa-solid fa-plus"></i>
+              </button>
+            </article>
+          </div>
+        </section>
+
+        <div class="aside">
+          <div class="wallet">
+            <div class="slab" aria-hidden="true"></div>
+            <div class="credit-card">
+              <div class="brand">
+                <i class="fa-regular fa-credit-card"></i> Universal Card
+              </div>
+              <div class="number">5214 4587 9658 1452</div>
+              <div class="row">
+                <span>John Smith</span>
+                <span>12/24</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="order">
+            <div class="order-head">
+              <h3>Order Menu</h3>
+              <a class="see-all" href="#">See All</a>
+            </div>
+
+            <ul class="cart">
+              <li class="cart-item" data-price="12">
+                <div class="thumb">
+                  <img
+                    src="images/f0d0b09f92238aca7a81306ecf1176a683952430.png"
+                    alt=""
+                  />
+                </div>
+                <div class="item-info">
+                  <span class="name">Pizza with Mushrooms</span>
+                  <span class="sub">$12</span>
+                </div>
+                <div class="qty">
+                  <button class="step minus" aria-label="Decrease">
+                    <i class="fa-solid fa-minus"></i>
+                  </button>
+                  <span class="count">1</span>
+                  <button class="step plus" aria-label="Increase">
+                    <i class="fa-solid fa-plus"></i>
+                  </button>
+                </div>
+              </li>
+
+              <li class="cart-item" data-price="40">
+                <div class="thumb">
+                  <img
+                    src="images/f0d0b09f92238aca7a81306ecf1176a683952430.png"
+                    alt=""
+                  />
+                </div>
+                <div class="item-info">
+                  <span class="name">Meat with Potato</span>
+                  <span class="sub">$40</span>
+                </div>
+                <div class="qty">
+                  <button class="step minus" aria-label="Decrease">
+                    <i class="fa-solid fa-minus"></i>
+                  </button>
+                  <span class="count">1</span>
+                  <button class="step plus" aria-label="Increase">
+                    <i class="fa-solid fa-plus"></i>
+                  </button>
+                </div>
+              </li>
+            </ul>
+
+            <div class="total">
+              <span class="label">Total Price</span>
+              <span class="value" id="totalPrice">$52.00</span>
+            </div>
+
+            <button class="checkout">
+              <i class="fa-solid fa-bag-shopping"></i> Checkout
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
